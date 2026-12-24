@@ -1,0 +1,29 @@
+{
+    "train": {
+        "samples": 177867,
+        "total_tokens": 5991636,
+        "min_length": 8,
+        "max_length": 128,
+        "mean_length": 33.69,
+        "truncated_questions": 502,
+        "truncated_answers": 2764
+    },
+    "validation": {
+        "samples": 21715,
+        "total_tokens": 728188,
+        "min_length": 9,
+        "max_length": 128,
+        "mean_length": 33.53,
+        "truncated_questions": 50,
+        "truncated_answers": 325
+    },
+    "test": {
+        "samples": 21700,
+        "total_tokens": 734798,
+        "min_length": 10,
+        "max_length": 128,
+        "mean_length": 33.86,
+        "truncated_questions": 60,
+        "truncated_answers": 319
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "baseline": {
+        "model": "Pretrained GPT-2",
+        "test_samples": 21700,
+        "target_tokens": 324338,
+        "correct_tokens": 91645,
+        "test_loss": 3.844813613313407,
+        "perplexity": 46.74996996681438,
+        "token_accuracy": 28.25601687128859,
+        "evaluation_seconds": 24.033157499987283,
+        "samples_per_second": 902.9192273221479,
+        "tokens_per_second": 13495.438541530451
+    },
+    "finetuned": {
+        "model": "Fine-tuned GPT-2",
+        "test_samples": 21700,
+        "target_tokens": 324338,
+        "correct_tokens": 121279,
+        "test_loss": 3.315163666603821,
+        "perplexity": 27.526898849958883,
+        "token_accuracy": 37.39278160437568,
+        "evaluation_seconds": 23.26816890000191,
+        "samples_per_second": 932.604541992912,
+        "tokens_per_second": 13939.128660870832
+    },
+    "loss_reduction_percent": 13.775698901906999,
+    "perplexity_reduction_percent": 41.11889511480127,
+    "token_accuracy_gain_pp": 9.136764733087087
+}

@@ -1,0 +1,26 @@
+{
+    "seed": 42,
+    "split_method": "movie_id",
+    "total_pairs": 221282,
+    "total_movies": 617,
+    "splits": {
+        "train": {
+            "pairs": 177867,
+            "movies": 493,
+            "mean_input_words": 10.27,
+            "mean_target_words": 10.6
+        },
+        "validation": {
+            "pairs": 21715,
+            "movies": 61,
+            "mean_input_words": 10.06,
+            "mean_target_words": 10.65
+        },
+        "test": {
+            "pairs": 21700,
+            "movies": 63,
+            "mean_input_words": 10.37,
+            "mean_target_words": 10.63
+        }
+    }
+}

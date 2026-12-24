@@ -1,0 +1,6 @@
+{
+    "model": "GPT-2 pretrained",
+    "validation_loss": 3.88582706451416,
+    "validation_perplexity": 48.707209810164386,
+    "validation_samples": 21715
+}

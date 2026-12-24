@@ -1,0 +1,25 @@
+{
+    "model": "GPT-2 fine-tuned",
+    "epochs": 3,
+    "completed_epoch": 3.0,
+    "training_steps": 16677,
+    "training_samples": 177867,
+    "validation_samples": 21715,
+    "trainable_parameters": 124439808,
+    "learning_rate": 5e-05,
+    "batch_size": 16,
+    "gradient_accumulation_steps": 2,
+    "training_loss": 3.251312053138535,
+    "pretrained_validation_loss": 3.88582706451416,
+    "pretrained_validation_perplexity": 48.707209810164386,
+    "finetuned_validation_loss": 3.3208484649658203,
+    "finetuned_validation_perplexity": 27.68382935596798,
+    "best_checkpoint": "checkpoint-11118",
+    "training_runtime_seconds": 2266.7073,
+    "resumed": false,
+    "gpu_memory": {
+        "allocated_mb": 1454.76,
+        "reserved_mb": 5334.0,
+        "peak_allocated_mb": 4938.52
+    }
+}
